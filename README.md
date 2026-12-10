@@ -31,3 +31,9 @@ Helps paint-by-number crafters mix replacement paints for colors they are runnin
 Helps bloggers organize ideas and thoughts when writing articles. It preserves the author's ideas and tone. Sections are worked on one at a time. Drafts are stored in Google Docs.
 
 **Testing and validation:** Developed from my own experience writing blog articles for my personal site.
+
+### [Cover Letter](cover-letter.md) (Work in progress)
+
+Helps authors organize, draft, and polish cover letters relevant to a job posting using their CV as a reference along with their thinking. The author supplies the ideas and writes each paragraph, with ChatGPT helping refine the letter in Google Docs while preserving the author's voice.
+
+**Testing and validation:** Work in progress.
