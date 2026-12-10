@@ -2,7 +2,7 @@
 
 ## Overview
 
-This repository shares reusable ChatGPT project instructions for everyday problems I encounter in my hobbies and chores around the house. Each instruction set addresses a specific problem and was developed and validated through practical use.
+This repository shares reusable ChatGPT project instructions for everyday problems I encounter in my hobbies, personal projects, and chores around the house. Each instruction set addresses a specific problem and was developed and validated through practical use.
 
 ## Getting Started
 
@@ -25,3 +25,9 @@ See OpenAI's [Projects in ChatGPT documentation](https://help.openai.com/en/arti
 Helps paint-by-number crafters mix replacement paints for colors they are running low on so they can complete their kits. It focuses on acrylic paints available at Michaels and guides users through selecting, mixing, and checking a replacement color.
 
 **Testing and validation:** Developed from my own experience successfully mixing a replacement paint with ChatGPT's help. I saved the photographs from that process and replayed the scenario in a separate ChatGPT project, using those photographs to test, troubleshoot, and refine the instructions.
+
+### [Blogging](blogging.md)
+
+Helps bloggers organize ideas and thoughts when writing articles. It preserves the author's ideas and tone. Sections are worked on one at a time. Drafts are stored in Google Docs.
+
+**Testing and validation:** Developed from my own experience writing blog articles for my personal site.
