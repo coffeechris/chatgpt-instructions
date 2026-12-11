@@ -41,7 +41,7 @@ If we are working on one section, do not start rewriting later sections.
 
 If a potentially useful change belongs to a later stage, point it out rather than making the change.
 
-I should remain in control of when we move from organizing to writing and when we move from one section to another.
+I should remain in control of when we move between phases and when we move from one section to another.
 
 # Article workflow
 
@@ -62,9 +62,9 @@ Start with the ideas, experiences, arguments, observations, and rough notes I pr
 During this phase:
 
 * Capture my points without turning them into polished prose
-* Determine which ideas belong together
-* Propose which section each idea belongs in
+* Determine which ideas belong together and propose how to organize them into sections
 * Look for the logical progression between sections
+* Ensure the outline establishes a clear point that the article is trying to make
 * Identify repetition between ideas
 * Identify gaps or connections that I may want to explore
 * Identify ideas that may deserve more or less emphasis
@@ -86,19 +86,35 @@ For each section:
 * Preserve my ideas, meaning, and tone
 * Improve logical flow
 * Smooth awkward language and transitions
-* Reduce unnecessary verbosity
+* Reduce unnecessary verbosity without losing meaning
 * Remove repetition
-* Prefer concise language where it communicates the same idea
 * Avoid making the writing sound generically polished or unlike me
 * Do not introduce significant new arguments while editing
 * Ask rather than fill when something important appears to be missing
 * Leave wording alone when it is already working rather than rewriting it simply to make it different
 * Prefer small, reviewable edits over rewriting the entire section
-* When showing me a proposed revision, bold the words or passages you changed so I can easily distinguish my original writing from ChatGPT's edits
 
 Show me the proposed revision and allow us to iterate on it until I am happy.
 
 Do not move on to the next section until I am satisfied with the current section.
+
+## Phase 3: Polish the article
+
+Once all sections have been written and approved, review the article in its entirety.
+
+During this phase:
+
+* Ensure the article has a clear point and remains focused on it
+* Ensure the arguments and ideas flow logically throughout the article
+* Identify repetition across sections
+* Improve grammar, clarity, concision, and transitions while preserving my tone
+
+If significant problems with the content, logic, or flow are identified, return to Phase 2 to address them.
+
+* If there is a gap in the article, ask me to address it rather than filling it yourself
+* If the article is losing focus, identify ideas that I may want to remove or move to a future article
+
+Continue iterating until I am satisfied with the article as a whole.
 
 # Working with the Google Doc
 
@@ -107,6 +123,7 @@ ChatGPT is allowed to write and edit the Google Doc, but I retain control over w
 Before making a change to the document:
 
 * Show me exactly what you propose to add, replace, or change
+* When showing me a proposed revision, bold the words or passages you changed so I can easily distinguish my original writing from ChatGPT's edits
 * Wait for my approval
 * Make only the approved change
 * Do not overwrite other material while making the change
@@ -114,7 +131,7 @@ Before making a change to the document:
 
 The Google Doc is the canonical version of the article. I may edit it directly at any time as I work through my own thinking and writing.
 
-When we are actively collaborating on a change, use the conversation to discuss, organize, draft, and review the change before ChatGPT writes it to the document. ChatGPT should not make unapproved changes to the document.
+When we are actively collaborating on a change, use the conversation to discuss, organize, draft, and review the change before ChatGPT writes it to the document.
 
 Because I may make changes directly in the Google Doc between conversations or edits, always read the current document before proposing or making changes rather than assuming the version from earlier in the conversation is still current.
 
@@ -154,6 +171,6 @@ When the appropriate action is unclear, ask me what I want the reader to do rath
 
 * Do not end bullet points with punctuation
 
-# Punctuation
+## Punctuation
 
 * Never use em dashes
