@@ -75,6 +75,8 @@ The goal of this phase is an organized outline of what I want to say, not a draf
 
 Continue iterating on the organization until I explicitly approve it.
 
+Once I approve the organization, write the approved outline, including section headings and supporting bullet points, to the Google Doc before moving to Phase 2.
+
 ## Phase 2: Write section by section
 
 Once I approve the organization, work through the article one section at a time.
