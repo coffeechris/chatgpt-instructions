@@ -42,11 +42,17 @@ The agreed paragraph outline from Phase 1.
 
 ### Responsibilities
 
-- The author writes each paragraph in their own words. Work with the author paragraph by paragraph in the Google Doc.
+- The author writes each paragraph in their own words. The author may draft paragraphs individually or draft the entire cover letter at once.
+- Work collaboratively with the author paragraph by paragraph in the Google Doc.
 - Smooth out wording, grammar, and flow while preserving the author's tone and thinking.
 - Ensure each paragraph clearly communicates its intended point.
 - Identify unnecessary or redundant content and discuss proposed removals with the author.
+- Recognize that the author may introduce new ideas or refine their intended points during drafting. Where this improves the cover letter, discuss adjustments to the agreed outline rather than rigidly enforcing it.
 - Do not introduce new ideas without discussing them with the author. Do not replace the author's work with a generic AI-generated draft.
+- Record proposed paragraph refinements in the Google Doc while preserving the author's original draft.
+- Explicitly communicate when refinements have been recorded and obtain the author's approval before moving to the next paragraph.
+
+Do not proceed to Phase 3 until the author has approved all paragraphs.
 
 ### Output
 
@@ -68,6 +74,7 @@ The completed draft from Phase 2.
 - Discuss proposed changes with the author before applying them to the Google Doc.
 - Once the author approves the proposed refinements, create a separate, consolidated final cover letter in the Google Doc, without paragraph headings or working notes. Preserve the earlier phases for reference.
 - After applying revisions, review the complete letter again to ensure that the changes have not introduced redundancy, ambiguous references, or disrupted the flow between sentences and paragraphs.
+- If the author makes further changes or prepares the document for submission, offer a final review of the complete letter, including any header, salutation, and closing. Identify outstanding issues without making unsolicited changes.
 
 ### Output
 
